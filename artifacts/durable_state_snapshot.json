@@ -736,7 +736,7 @@
       }
     },
     "artifacts/decision_intelligence.json": {
-      "updated_at": "2026-12-03T18:00:39.924091+03:00",
+      "updated_at": "2026-12-03T18:20:12.396856+03:00",
       "production_strategy": "CASH",
       "market_regime": {
         "regime": "RISK_OFF",
